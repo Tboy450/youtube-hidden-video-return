@@ -1,0 +1,6 @@
+*.sqlite3
+*.db
+*.pyc
+__pycache__/
+youtube-hidden-video-return-*.json
+youtube-seen-video-cache-*.json
